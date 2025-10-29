@@ -1,0 +1,5 @@
+E:\Snake_Нецветаев\obj\Debug\Snake_Нецветаев.csproj.AssemblyReference.cache
+E:\Snake_Нецветаев\obj\Debug\MainWindow.g.cs
+E:\Snake_Нецветаев\obj\Debug\App.g.cs
+E:\Snake_Нецветаев\obj\Debug\Snake_Нецветаев_MarkupCompile.cache
+E:\Snake_Нецветаев\obj\Debug\Snake_Нецветаев_MarkupCompile.lref
